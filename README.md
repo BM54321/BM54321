@@ -35,7 +35,16 @@ I'm an Information Technology student who enjoys learning programming and buildi
 
 ### Database
 - SQL
+## 🎯 Hobbies & Interests
 
+- 📚 Reading Manga
+  - Vagabond
+  - Vinland Saga
+  - The Climber
+  - Berserk
+- 💻 Exploring programming and new technologies
+- 🎮 Gaming
+- 🛠️ Building personal projects
 ---
 
 <div align="center">
