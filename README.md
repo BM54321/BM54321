@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/banner.png" width="100%" alt="Brent Mathew Banner"/>
+<img src="assets/vagabondbanner.jpg" width="100%" alt="Brent Mathew Banner"/>
 
 # Hello, I'm Brent Mathew 👋
 
