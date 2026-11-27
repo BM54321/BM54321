@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="assets/vagabondbanner.jpg" width="100%" alt="Brent Mathew Banner"/>
+<img src="assets/vagabondBanner.jpg" width="100%" alt="Brent Mathew Banner"/>
 
 # Hello, I'm Brent Mathew 👋
 
@@ -35,6 +35,7 @@ I'm an Information Technology student who enjoys learning programming and buildi
 
 ### Database
 - SQL
+
 ## 🎯 Hobbies & Interests
 
 - 📚 Reading Manga
